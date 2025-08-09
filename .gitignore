@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Virtual Environment
+bin/
+include/
+pip-selfcheck.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# MCP Config (sensitive data)
+infraestrutura_mcp/config_mcp/secrets/
+infraestrutura_mcp/config_mcp/*.key
+infraestrutura_mcp/config_mcp/*.pem
+
+# Claude
+agentes/.claude/cache/
+agentes/.claude/sessions/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Backup files
+*.bak
+*.backup
+*_backup/
+
+# Data files (potentially large or sensitive)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json.gz
+
+# But keep example files
+!examples/*.csv
+!examples/*.json
+!templates/*.json
+
+# Project specific
+transferencia_dados/*.tmp
+*/projetos_atuais/*/cache/
+*/projetos_atuais/*/output/
+*/projetos_atuais/*/data/
+
+# Keep README files
+!README.md
+!*/README.md
